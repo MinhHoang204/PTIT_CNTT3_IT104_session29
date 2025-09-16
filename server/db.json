@@ -1,0 +1,101 @@
+{
+  "product": [
+    {
+      "id": 1,
+      "product_name": "Laptop Dell XPS 13",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/Dell/XPS_13_9340_Core_Ultra_7/IMG_4090.JPG",
+      "price": 28000000,
+      "quantity": 10,
+      "created_at": "2025-09-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "product_name": "iPhone 15 Pro",
+      "image": "https://www.apple.com/newsroom/images/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/article/Apple-iPhone-15-Pro-lineup-color-lineup-geo-230912_big.jpg.large_2x.jpg",
+      "price": 35000000,
+      "quantity": 15,
+      "created_at": "2025-09-11T10:30:00Z"
+    },
+    {
+      "id": 3,
+      "product_name": "Samsung Galaxy S24",
+      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6570/6570303_sd.jpg",
+      "price": 27000000,
+      "quantity": 20,
+      "created_at": "2025-09-12T14:00:00Z"
+    },
+    {
+      "id": 4,
+      "product_name": "MacBook Pro 14 M3",
+      "image": "https://vn.images.search.yahoo.com/search/images;_ylt=Awrx.ZfqHMloHwIAguZrUwx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=MacBook+Pro+14+M3&fr2=piv-web&type=E210VN826G0&fr=mcafee#id=0&iurl=https%3A%2F%2Fwww.notebookcheck.net%2Ffileadmin%2FNotebooks%2FApple%2FMacBook_Pro_14_2023_M3_Max%2FIMG_1008.JPG&action=click",
+      "price": 48000000,
+      "quantity": 8,
+      "created_at": "2025-09-13T09:15:00Z"
+    },
+    {
+      "id": 5,
+      "product_name": "Sony WH-1000XM5",
+      "image": "https://www.bhphotovideo.com/images/images2000x2000/sony_wh1000xm5_s_wh_1000xm5_noise_canceling_wireless_over_ear_1706394.jpg",
+      "price": 9500000,
+      "quantity": 30,
+      "created_at": "2025-09-14T11:45:00Z"
+    }
+  ],
+
+  "student": [
+    {
+      "id": 1,
+      "student_name": "Nguyễn Văn A",
+      "email": "an.nguyen@example.com",
+      "address": "Hà Nội",
+      "phone": "0912345678",
+      "status": true,
+      "created_at": "2025-09-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "student_name": "Trần Thị B",
+      "email": "binh.tran@example.com",
+      "address": "Đà Nẵng",
+      "phone": "0987654321",
+      "status": false,
+      "created_at": "2025-09-11T10:30:00Z"
+    },
+    {
+      "id": 3,
+      "student_name": "Lê Văn C",
+      "email": "cuong.le@example.com",
+      "address": "Hải Phòng",
+      "phone": "0905123456",
+      "status": true,
+      "created_at": "2025-09-12T14:00:00Z"
+    },
+    {
+      "id": 4,
+      "student_name": "Phạm Thị D",
+      "email": "dung.pham@example.com",
+      "address": "Hồ Chí Minh",
+      "phone": "0938123456",
+      "status": true,
+      "created_at": "2025-09-13T09:15:00Z"
+    },
+    {
+      "id": 5,
+      "student_name": "Hoàng Văn E",
+      "email": "em.hoang@example.com",
+      "address": "Cần Thơ",
+      "phone": "0978123456",
+      "status": false,
+      "created_at": "2025-09-14T11:45:00Z"
+    },
+    {
+      "id": 6,
+      "student_name": "Nguyễn Văn Nam",
+      "email": "nam.nguyen@example.com",
+      "address": "Huế",
+      "phone": "0911222333",
+      "status": true,
+      "created_at": "2025-09-16T08:30:00.000Z"
+    }
+  ]
+}
